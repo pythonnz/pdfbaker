@@ -24,5 +24,4 @@ jobs:
           echo "$PWD/.venv/bin" >> $GITHUB_PATH
           uv sync --dev
       - name: Run pip-audit
-        run: |
-          pip-audit --ignore-vuln GHSA-4xh5-x5gv-qwph
+        run: pip-audit
